@@ -51,4 +51,6 @@ ul.topnav li a:hover {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: #2B7F9E;
+  padding: 20px 0;
 }
