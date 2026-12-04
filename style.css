@@ -47,10 +47,16 @@ ul.topnav li a:hover {
   text-align: center;
 }
 
+.non-title-image {
+  background-color: #2B7F9E;
+  border: 6px solid #2B7F9E;
+  border-radius: 12px;
+  padding: 10px;
+}
+
 .centered-image {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #2B7F9E;
-  padding: 20px 0;
+  padding: 15px;
 }
