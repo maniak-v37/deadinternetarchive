@@ -43,6 +43,7 @@ ul.topnav li a:hover {
   padding: 5px;
   border-radius: 10px;
   text-align: center;
+  font-size: 20px;
 }
 
 .centered {
@@ -50,6 +51,10 @@ ul.topnav li a:hover {
 }
 
 .non-title-image {
+  display: block;
+  margin: 15px auto;
+  width: 700px;
+  max-width: 90%;
   background-color: #2B7F9E;
   border: 6px solid #2B7F9E;
   border-radius: 12px;
