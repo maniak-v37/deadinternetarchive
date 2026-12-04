@@ -28,12 +28,14 @@ ul.topnav li a {
   color: #2a1f2f;
   padding: 14px 16px;
   text-decoration: none;
+  font-family: Montserrat;
+  font-weight: bold;
 }
 
 /* Change color on hover */
 ul.topnav li a:hover {
-  background-color: #dddddd;
-  color: black;
+  background-color: #d93829;
+  color: white;
 }
 
 .Montserrat {
